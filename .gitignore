@@ -1,0 +1,10 @@
+﻿Lib/
+Scripts/
+Include/
+share/
+*.tar
+.idea/
+venv/
+__pycache__/
+*.pyc
+*.dll

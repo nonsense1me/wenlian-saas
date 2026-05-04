@@ -1,0 +1,40 @@
+wenlian-saas/
+├── backend/                    # 后端服务
+│   ├── app/
+│   │   ├── __init__.py
+│   │   ├── main.py            # FastAPI主入口
+│   │   ├── config.py          # 配置文件
+│   │   ├── models/            # 数据库模型
+│   │   │   ├── __init__.py
+│   │   │   └── database.py
+│   │   ├── api/               # API路由
+│   │   │   ├── __init__.py
+│   │   │   ├── predict.py     # 预测接口
+│   │   │   ├── auth.py        # 认证接口
+│   │   │   └── user.py        # 用户接口
+│   │   ├── services/          # 业务逻辑
+│   │   │   ├── __init__.py
+│   │   │   ├── model_service.py   # 模型推理
+│   │   │   ├── alert_service.py   # 预警推送
+│   │   │   └── cache_service.py   # 缓存
+│   │   └── utils/             # 工具函数
+│   │       ├── __init__.py
+│   │       ├── preprocess.py  # 文本预处理
+│   │       └── auth.py        # API Key验证
+│   ├── requirements.txt
+│   ├── Dockerfile
+│   └── .env
+├── frontend/                   # 前端页面
+│   ├── index.html             # 主页面
+│   ├── dashboard.html         # 控制台
+│   ├── css/
+│   │   └── style.css
+│   ├── js/
+│   │   ├── api.js             # API调用
+│   │   └── dashboard.js
+│   └── assets/
+├── models/                     # 模型文件
+│   ├── model_best.pt          # 训练好的模型权重
+│   └── word2idx.pt            # 词表
+├── docker-compose.yml
+└── nginx.conf
